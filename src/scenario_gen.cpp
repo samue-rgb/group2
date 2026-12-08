@@ -66,5 +66,6 @@ std::vector<Stop> generate_scenario(ScenarioType type, int num_stops, unsigned i
         }
     }
 
+    
     return stops;
 }
