@@ -31,6 +31,7 @@ inline double euclidean_distance(const Stop& a, const Stop& b) {
     return std::sqrt(dx * dx + dy * dy);
 }
 
+
 inline double compute_tour_distance(const std::vector<Stop>& stops, const std::vector<int>& tour) {
     if (tour.size() < 2 || stops.empty()) {
         return 0.0;
