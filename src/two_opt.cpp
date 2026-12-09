@@ -59,7 +59,6 @@ RouteResult improve_with_two_opt(const std::vector<Stop>& stops,
     if (depot_it != improved.tour.end() && depot_it != improved.tour.begin()) {
         std::rotate(improved.tour.begin(), depot_it, improved.tour.end());
     }
-
     improved.total_distance = compute_tour_distance(stops, improved.tour);
 
     const auto end = clock::now();
