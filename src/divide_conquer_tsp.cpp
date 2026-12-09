@@ -66,6 +66,7 @@ std::vector<int> merge_tours(const std::vector<Stop>& stops,
         std::size_t best_pos = left_tour.size();
         double best_delta = std::numeric_limits<double>::infinity();
 
+        
         for (std::size_t i = 0; i < left_tour.size(); ++i) {
             const int a = left_tour[i];
             const int b = left_tour[(i + 1) % left_tour.size()];
@@ -122,7 +123,7 @@ void rotate_tour_to_depot(std::vector<int>& tour) {
     }
 }
 
-} // namespace
+} // namespace 
 
 RouteResult solve_divide_and_conquer_tsp(const std::vector<Stop>& stops) {
     using clock = std::chrono::steady_clock;
